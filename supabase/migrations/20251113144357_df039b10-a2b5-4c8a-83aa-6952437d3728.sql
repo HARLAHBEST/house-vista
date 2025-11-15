@@ -1,4 +1,4 @@
--- Create properties table
+
 CREATE TABLE public.properties (
   id UUID NOT NULL DEFAULT gen_random_uuid() PRIMARY KEY,
   user_id UUID NOT NULL REFERENCES auth.users(id) ON DELETE CASCADE,
